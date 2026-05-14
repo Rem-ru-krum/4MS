@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37012.4
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{54435603-DBB4-11D2-8724-00A0C9A8B90C}") = "Instaler_4MS", "Instaler_Reshatora_-_4-re_metoda.vdproj", "{E598971E-86B8-B472-61B9-FE69CCFD11FB}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "4MS", "..\Reshator_-_4-re_metoda\4MS.csproj", "{6C96F80D-74CC-4908-9445-A804239B7EFE}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{E598971E-86B8-B472-61B9-FE69CCFD11FB}.Debug|Any CPU.ActiveCfg = Debug
+		{E598971E-86B8-B472-61B9-FE69CCFD11FB}.Debug|Any CPU.Build.0 = Debug
+		{E598971E-86B8-B472-61B9-FE69CCFD11FB}.Release|Any CPU.ActiveCfg = Release
+		{E598971E-86B8-B472-61B9-FE69CCFD11FB}.Release|Any CPU.Build.0 = Release
+		{6C96F80D-74CC-4908-9445-A804239B7EFE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6C96F80D-74CC-4908-9445-A804239B7EFE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6C96F80D-74CC-4908-9445-A804239B7EFE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6C96F80D-74CC-4908-9445-A804239B7EFE}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {38817220-DD71-4E07-B699-40F5AC7A35AD}
+	EndGlobalSection
+EndGlobal

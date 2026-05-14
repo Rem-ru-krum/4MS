@@ -1,0 +1,16 @@
+D:\Laba\Reshator_-_4-re_metoda\Reshator_-_4-re_metoda\bin\Debug\4MS.exe.config
+D:\Laba\Reshator_-_4-re_metoda\Reshator_-_4-re_metoda\bin\Debug\4MS.exe
+D:\Laba\Reshator_-_4-re_metoda\Reshator_-_4-re_metoda\bin\Debug\4MS.pdb
+D:\Laba\Reshator_-_4-re_metoda\Reshator_-_4-re_metoda\obj\Debug\4MS.csproj.AssemblyReference.cache
+D:\Laba\Reshator_-_4-re_metoda\Reshator_-_4-re_metoda\obj\Debug\Reshator___4_re_metoda.Form1.resources
+D:\Laba\Reshator_-_4-re_metoda\Reshator_-_4-re_metoda\obj\Debug\Reshator___4_re_metoda.Form5.resources
+D:\Laba\Reshator_-_4-re_metoda\Reshator_-_4-re_metoda\obj\Debug\Reshator___4_re_metoda.Form4.resources
+D:\Laba\Reshator_-_4-re_metoda\Reshator_-_4-re_metoda\obj\Debug\Reshator___4_re_metoda.Form3.resources
+D:\Laba\Reshator_-_4-re_metoda\Reshator_-_4-re_metoda\obj\Debug\Reshator___4_re_metoda.Form2.resources
+D:\Laba\Reshator_-_4-re_metoda\Reshator_-_4-re_metoda\obj\Debug\Reshator___4_re_metoda.Form6.resources
+D:\Laba\Reshator_-_4-re_metoda\Reshator_-_4-re_metoda\obj\Debug\Reshator___4_re_metoda.Properties.Resources.resources
+D:\Laba\Reshator_-_4-re_metoda\Reshator_-_4-re_metoda\obj\Debug\4MS.csproj.GenerateResource.cache
+D:\Laba\Reshator_-_4-re_metoda\Reshator_-_4-re_metoda\obj\Debug\4MS.csproj.CoreCompileInputs.cache
+D:\Laba\Reshator_-_4-re_metoda\Reshator_-_4-re_metoda\obj\Debug\4MS.exe
+D:\Laba\Reshator_-_4-re_metoda\Reshator_-_4-re_metoda\obj\Debug\4MS.pdb
+D:\Laba\Reshator_-_4-re_metoda\Reshator_-_4-re_metoda\obj\Debug\4MS.exe.config
